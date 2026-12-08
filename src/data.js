@@ -8,7 +8,7 @@ export const profile = {
   email: 'grao34535@gmail.com',
   github: 'https://github.com/pgrtech09',
   linkedin: '', // e.g. 'https://www.linkedin.com/in/your-id'
-  resume: '/resume.pdf', // put your file at public/resume.pdf
+  resume: '${import.meta.env.BASE_URL}resume.pdf', // put your file at public/resume.pdf
 }
 
 export const nav = ['About', 'Skills', 'Projects', 'PGR Tech', 'Education', 'Experience', 'Vision', 'Contact']
